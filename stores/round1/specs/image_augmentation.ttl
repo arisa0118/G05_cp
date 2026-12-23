@@ -6,7 +6,7 @@
 
 <http://taica.course/cp/data/round1/spec/image_augmentation> a cp:Spec ;
     cp:declaresAxis spec:image_augmentation_axis ;
-    cp:ingestedAt "2026-12-23T15:07:57+00:00"^^xsd:dateTime ;
+    cp:ingestedAt "2026-12-23T16:09:22+00:00"^^xsd:dateTime ;
     cp:name "image_augmentation" ;
     cp:sourcePath "/home/user/G05_cp_repo/my_specs/image_augmentation.ttl" ;
     cp:sourceSha256 "db686c164c61b7abdcd6932c21efa3a5b039bdb9736c1530e482fd0ee44c0873" .

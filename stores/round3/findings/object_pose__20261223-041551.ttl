@@ -205,7 +205,7 @@
     cp:ofRollout <http://taica.course/cp/data/round3/rollout/20261223-041551> ;
     cp:ofSpec <http://taica.course/cp/data/round3/spec/object_pose> ;
     cp:runsInDistribution "50"^^xsd:nonNegativeInteger ;
-    cp:verifiedAt "2026-12-23T15:05:38+00:00"^^xsd:dateTime .
+    cp:verifiedAt "2026-12-23T16:03:26+00:00"^^xsd:dateTime .
 
 <http://taica.course/cp/data/round3/rollout/20261223-041551> a cp:Rollout ;
     cp:checkpoint "checkpoints/r3-te" ;
@@ -263,7 +263,7 @@
         <http://taica.course/cp/data/round3/rollout/20261223-041551/run/7>,
         <http://taica.course/cp/data/round3/rollout/20261223-041551/run/8>,
         <http://taica.course/cp/data/round3/rollout/20261223-041551/run/9> ;
-    cp:ingestedAt "2026-12-23T15:05:38+00:00"^^xsd:dateTime ;
+    cp:ingestedAt "2026-12-23T16:03:26+00:00"^^xsd:dateTime ;
     cp:name "20261223-041551" ;
     cp:seed 42 ;
     cp:sourcePath "/home/user/G05_cp_repo/results/round3/20261223-041551.jsonl" ;

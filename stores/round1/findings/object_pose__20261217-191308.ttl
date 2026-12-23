@@ -186,7 +186,7 @@
     cp:ofRollout <http://taica.course/cp/data/round1/rollout/20261217-191308> ;
     cp:ofSpec <http://taica.course/cp/data/round1/spec/object_pose> ;
     cp:runsInDistribution "0"^^xsd:nonNegativeInteger ;
-    cp:verifiedAt "2026-12-23T14:38:42+00:00"^^xsd:dateTime .
+    cp:verifiedAt "2026-12-23T16:09:31+00:00"^^xsd:dateTime .
 
 <http://taica.course/cp/data/round1/rollout/20261217-191308> a cp:Rollout ;
     cp:checkpoint "checkpoints/act-toyblocks-round1" ;
@@ -244,7 +244,7 @@
         <http://taica.course/cp/data/round1/rollout/20261217-191308/run/7>,
         <http://taica.course/cp/data/round1/rollout/20261217-191308/run/8>,
         <http://taica.course/cp/data/round1/rollout/20261217-191308/run/9> ;
-    cp:ingestedAt "2026-12-23T14:38:42+00:00"^^xsd:dateTime ;
+    cp:ingestedAt "2026-12-23T16:09:31+00:00"^^xsd:dateTime ;
     cp:name "20261217-191308" ;
     cp:seed 42 ;
     cp:sourcePath "/home/user/G05_cp_repo/results/round1/20261217-191308.jsonl" ;

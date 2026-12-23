@@ -104,5 +104,5 @@
     cp:ofSpec <http://taica.course/cp/data/round2/spec/image_augmentation> ;
     cp:onDataset <http://taica.course/cp/data/round2> ;
     cp:passed true ;
-    cp:verifiedAt "2026-12-23T15:07:38+00:00"^^xsd:dateTime .
+    cp:verifiedAt "2026-12-23T16:10:45+00:00"^^xsd:dateTime .
 

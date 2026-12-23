@@ -24,7 +24,7 @@
     cp:ofSpec <http://taica.course/cp/data/round1/spec/image_augmentation> ;
     cp:onDataset <http://taica.course/cp/data/round1> ;
     cp:passed false ;
-    cp:verifiedAt "2026-12-23T15:07:58+00:00"^^xsd:dateTime .
+    cp:verifiedAt "2026-12-23T16:09:28+00:00"^^xsd:dateTime .
 
 <http://taica.course/cp/data/round1/spec/image_augmentation/rect_light_requirement/cell/0> a cp:LightingCell ;
     cp:cellColorTemperatureMax 4166.666667 ;
