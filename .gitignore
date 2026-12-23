@@ -37,7 +37,7 @@ dependencies/IsaacLab/**/*.egg-info/
 datasets/*
 
 # Verification stores (scripts/store.py), one per dataset
-stores/*
+#stores/*
 
 # Private external task files
 private_tasks/*

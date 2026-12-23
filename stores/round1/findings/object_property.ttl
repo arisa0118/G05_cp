@@ -1,0 +1,42 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/round1/spec/object_property/blue_block_by_name> cp:episodeCount "29"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/round1/spec/object_property/green_block_by_name> cp:episodeCount "29"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/round1/spec/object_property/red_block_by_name> cp:episodeCount "29"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/round1/spec/object_property/verification> a cp:Verification ;
+    cp:hasFinding <http://taica.course/cp/data/round1/spec/object_property/verification/finding/0>,
+        <http://taica.course/cp/data/round1/spec/object_property/verification/finding/1>,
+        <http://taica.course/cp/data/round1/spec/object_property/verification/finding/2> ;
+    cp:ofSpec <http://taica.course/cp/data/round1/spec/object_property> ;
+    cp:onDataset <http://taica.course/cp/data/round1> ;
+    cp:passed false ;
+    cp:verifiedAt "2026-12-23T14:37:20+00:00"^^xsd:dateTime .
+
+<http://taica.course/cp/data/round1/spec/object_property/blue_block_by_color> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/round1/spec/object_property/green_block_by_color> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/round1/spec/object_property/red_block_by_color> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/round1/spec/object_property/verification/finding/0> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/round1/spec/object_property/blue_block_by_color> ;
+    cp:message "'blue_block' reference \"blue object\" (color) is used by 0 episode(s); needs at least 10" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_property" .
+
+<http://taica.course/cp/data/round1/spec/object_property/verification/finding/1> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/round1/spec/object_property/green_block_by_color> ;
+    cp:message "'green_block' reference \"green object\" (color) is used by 0 episode(s); needs at least 10" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_property" .
+
+<http://taica.course/cp/data/round1/spec/object_property/verification/finding/2> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/round1/spec/object_property/red_block_by_color> ;
+    cp:message "'red_block' reference \"red object\" (color) is used by 0 episode(s); needs at least 10" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_property" .
+

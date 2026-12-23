@@ -1,0 +1,1846 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/toy-blocks-round1-final> a cp:Dataset ;
+    cp:fps "60"^^xsd:nonNegativeInteger ;
+    cp:hasEpisode <http://taica.course/cp/data/toy-blocks-round1-final/episode/0>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/1>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/10>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/11>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/12>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/13>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/14>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/15>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/16>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/17>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/18>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/19>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/2>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/20>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/21>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/22>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/23>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/24>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/25>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/26>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/27>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/28>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/3>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/4>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/5>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/6>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/7>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/8>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/9> ;
+    cp:ingestedAt "2026-12-19T12:43:42+00:00"^^xsd:dateTime ;
+    cp:name "toy-blocks-round1-final" ;
+    cp:recordedColorObject "blue_block",
+        "green_block",
+        "red_block" ;
+    cp:recordedLight "rect_light" ;
+    cp:recordedObject "blue_block",
+        "green_block",
+        "red_block" ;
+    cp:robotType "franka_panda" ;
+    cp:sourcePath "/home/user/G05_cp_repo/datasets/David1019255/toy-blocks-round1-final" ;
+    cp:sourceSha256 "eb86f055327f20e78f3af393df507823da15354160ad597e3adde4d8a84b1058" ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/0> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/0/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/0/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/0/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/0/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/red_block> ;
+    cp:index "0"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/0/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/0/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/0/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/0/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5649.118652 ;
+    cp:lightIntensity 4952.571777 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.448783 ;
+    cp:positionY 0.762879 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/green_block/position> a cp:Position ;
+    cp:positionX 3.261293 ;
+    cp:positionY 0.900999 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/0/object/red_block/position> a cp:Position ;
+    cp:positionX 3.532586 ;
+    cp:positionY 0.871279 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/1> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/1/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/1/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/1/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/1/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/red_block> ;
+    cp:index "1"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/1/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/1/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/1/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/1/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5506.191406 ;
+    cp:lightIntensity 4567.15332 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.385847 ;
+    cp:positionY 0.779861 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/green_block/position> a cp:Position ;
+    cp:positionX 3.222545 ;
+    cp:positionY 0.958348 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/1/object/red_block/position> a cp:Position ;
+    cp:positionX 3.504801 ;
+    cp:positionY 0.917848 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/10> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/10/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/10/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/10/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/10/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/red_block> ;
+    cp:index "10"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/10/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/10/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/10/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/10/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5840.78125 ;
+    cp:lightIntensity 4736.478027 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.439314 ;
+    cp:positionY 0.781366 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/green_block/position> a cp:Position ;
+    cp:positionX 3.211658 ;
+    cp:positionY 0.970765 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/10/object/red_block/position> a cp:Position ;
+    cp:positionX 3.50828 ;
+    cp:positionY 0.928797 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/11> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/11/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/11/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/11/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/11/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/red_block> ;
+    cp:index "11"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/11/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/11/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/11/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/11/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5709.203125 ;
+    cp:lightIntensity 5094.241211 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.360076 ;
+    cp:positionY 0.788564 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/green_block/position> a cp:Position ;
+    cp:positionX 3.20878 ;
+    cp:positionY 0.961659 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/11/object/red_block/position> a cp:Position ;
+    cp:positionX 3.451922 ;
+    cp:positionY 0.936567 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/12> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/12/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/12/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/12/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/12/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/red_block> ;
+    cp:index "12"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/12/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/12/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/12/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/12/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5843.726562 ;
+    cp:lightIntensity 4883.102051 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.397628 ;
+    cp:positionY 0.81011 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/green_block/position> a cp:Position ;
+    cp:positionX 3.297276 ;
+    cp:positionY 0.94378 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/12/object/red_block/position> a cp:Position ;
+    cp:positionX 3.513261 ;
+    cp:positionY 0.900424 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/13> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/13/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/13/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/13/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/13/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/red_block> ;
+    cp:index "13"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/13/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/13/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/13/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/13/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5732.953125 ;
+    cp:lightIntensity 5082.937988 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.350039 ;
+    cp:positionY 0.828568 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/green_block/position> a cp:Position ;
+    cp:positionX 3.238517 ;
+    cp:positionY 0.99622 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/13/object/red_block/position> a cp:Position ;
+    cp:positionX 3.500705 ;
+    cp:positionY 0.912218 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/14> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/14/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/14/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/14/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/14/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/red_block> ;
+    cp:index "14"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/14/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/14/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/14/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/14/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5716.803711 ;
+    cp:lightIntensity 5096.843262 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.355667 ;
+    cp:positionY 0.759885 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/green_block/position> a cp:Position ;
+    cp:positionX 3.210365 ;
+    cp:positionY 0.990766 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/14/object/red_block/position> a cp:Position ;
+    cp:positionX 3.499393 ;
+    cp:positionY 0.860356 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/15> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/15/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/15/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/15/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/15/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/red_block> ;
+    cp:index "15"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/15/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/15/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/15/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/15/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5485.120605 ;
+    cp:lightIntensity 4530.691406 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.429583 ;
+    cp:positionY 0.825447 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/green_block/position> a cp:Position ;
+    cp:positionX 3.279905 ;
+    cp:positionY 0.905741 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/15/object/red_block/position> a cp:Position ;
+    cp:positionX 3.49486 ;
+    cp:positionY 0.875799 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/16> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/16/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/16/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/16/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/16/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/red_block> ;
+    cp:index "16"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/16/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/16/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/16/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/16/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5438.449707 ;
+    cp:lightIntensity 5112.280273 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.372288 ;
+    cp:positionY 0.774441 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/green_block/position> a cp:Position ;
+    cp:positionX 3.253472 ;
+    cp:positionY 0.9195 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/16/object/red_block/position> a cp:Position ;
+    cp:positionX 3.524291 ;
+    cp:positionY 0.885021 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/17> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/17/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/17/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/17/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/17/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/red_block> ;
+    cp:index "17"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/17/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/17/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/17/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/17/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5472.87207 ;
+    cp:lightIntensity 5324.433105 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.436762 ;
+    cp:positionY 0.843081 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/green_block/position> a cp:Position ;
+    cp:positionX 3.261025 ;
+    cp:positionY 0.999065 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/17/object/red_block/position> a cp:Position ;
+    cp:positionX 3.529377 ;
+    cp:positionY 0.87499 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/18> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/18/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/18/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/18/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/18/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/red_block> ;
+    cp:index "18"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/18/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/18/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/18/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/18/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5443.313965 ;
+    cp:lightIntensity 5212.40332 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.405998 ;
+    cp:positionY 0.844151 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/green_block/position> a cp:Position ;
+    cp:positionX 3.233074 ;
+    cp:positionY 0.912742 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/18/object/red_block/position> a cp:Position ;
+    cp:positionX 3.545259 ;
+    cp:positionY 0.859368 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/19> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/19/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/19/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/19/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/19/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/red_block> ;
+    cp:index "19"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/19/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/19/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/19/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/19/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5493.712891 ;
+    cp:lightIntensity 5223.883789 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.429331 ;
+    cp:positionY 0.787148 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/green_block/position> a cp:Position ;
+    cp:positionX 3.218916 ;
+    cp:positionY 0.932472 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/19/object/red_block/position> a cp:Position ;
+    cp:positionX 3.479017 ;
+    cp:positionY 0.938524 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/2> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/2/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/2/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/2/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/2/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/red_block> ;
+    cp:index "2"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/2/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/2/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/2/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/2/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5402.32959 ;
+    cp:lightIntensity 5252.821289 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.366282 ;
+    cp:positionY 0.797464 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/green_block/position> a cp:Position ;
+    cp:positionX 3.212296 ;
+    cp:positionY 0.904675 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/2/object/red_block/position> a cp:Position ;
+    cp:positionX 3.473662 ;
+    cp:positionY 0.923719 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/20> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/20/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/20/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/20/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/20/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/red_block> ;
+    cp:index "20"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/20/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/20/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/20/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/20/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5845.525879 ;
+    cp:lightIntensity 5222.984863 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.399233 ;
+    cp:positionY 0.80653 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/green_block/position> a cp:Position ;
+    cp:positionX 3.243839 ;
+    cp:positionY 0.962358 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/20/object/red_block/position> a cp:Position ;
+    cp:positionX 3.488604 ;
+    cp:positionY 0.878225 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/21> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/21/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/21/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/21/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/21/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/red_block> ;
+    cp:index "21"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/21/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/21/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/21/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/21/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5572.050781 ;
+    cp:lightIntensity 5269.902832 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.423746 ;
+    cp:positionY 0.783463 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/green_block/position> a cp:Position ;
+    cp:positionX 3.235542 ;
+    cp:positionY 0.968849 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/21/object/red_block/position> a cp:Position ;
+    cp:positionX 3.542297 ;
+    cp:positionY 0.871316 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/22> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/22/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/22/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/22/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/22/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/red_block> ;
+    cp:index "22"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/22/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/22/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/22/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/22/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5745.022949 ;
+    cp:lightIntensity 4582.239258 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.397718 ;
+    cp:positionY 0.804292 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/green_block/position> a cp:Position ;
+    cp:positionX 3.272781 ;
+    cp:positionY 0.995861 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/22/object/red_block/position> a cp:Position ;
+    cp:positionX 3.529085 ;
+    cp:positionY 0.937556 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/23> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/23/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/23/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/23/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/23/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/red_block> ;
+    cp:index "23"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/23/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/23/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/23/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/23/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5487.15625 ;
+    cp:lightIntensity 4736.092285 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.401523 ;
+    cp:positionY 0.846097 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/green_block/position> a cp:Position ;
+    cp:positionX 3.207271 ;
+    cp:positionY 0.983377 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/23/object/red_block/position> a cp:Position ;
+    cp:positionX 3.493781 ;
+    cp:positionY 0.941431 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/24> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/24/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/24/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/24/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/24/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/red_block> ;
+    cp:index "24"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/24/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/24/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/24/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/24/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5612.310547 ;
+    cp:lightIntensity 4931.985352 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.429113 ;
+    cp:positionY 0.823318 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/green_block/position> a cp:Position ;
+    cp:positionX 3.263298 ;
+    cp:positionY 0.999149 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/24/object/red_block/position> a cp:Position ;
+    cp:positionX 3.546847 ;
+    cp:positionY 0.863057 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/25> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/25/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/25/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/25/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/25/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/red_block> ;
+    cp:index "25"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/25/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/25/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/25/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/25/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5402.339355 ;
+    cp:lightIntensity 5317.463379 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.429422 ;
+    cp:positionY 0.834068 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/green_block/position> a cp:Position ;
+    cp:positionX 3.201853 ;
+    cp:positionY 0.961558 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/25/object/red_block/position> a cp:Position ;
+    cp:positionX 3.484922 ;
+    cp:positionY 0.900992 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/26> a cp:Episode ;
+    cp:frameCount "3181"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/26/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/26/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/26/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/26/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/red_block> ;
+    cp:index "26"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/26/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/26/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/26/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/26/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5653.330566 ;
+    cp:lightIntensity 4721.023926 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.36416 ;
+    cp:positionY 0.838002 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/green_block/position> a cp:Position ;
+    cp:positionX 3.214712 ;
+    cp:positionY 0.960791 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/26/object/red_block/position> a cp:Position ;
+    cp:positionX 3.510545 ;
+    cp:positionY 0.93658 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/27> a cp:Episode ;
+    cp:frameCount "1948"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/27/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/27/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/27/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/27/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/red_block> ;
+    cp:index "27"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/27/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/27/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/27/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/27/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5415.321777 ;
+    cp:lightIntensity 5480.92041 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.359357 ;
+    cp:positionY 0.75373 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/green_block/position> a cp:Position ;
+    cp:positionX 3.285669 ;
+    cp:positionY 0.971185 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/27/object/red_block/position> a cp:Position ;
+    cp:positionX 3.470614 ;
+    cp:positionY 0.854475 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/28> a cp:Episode ;
+    cp:frameCount "2566"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/28/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/28/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/28/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/28/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/red_block> ;
+    cp:index "28"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/28/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/28/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/28/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/28/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5867.098633 ;
+    cp:lightIntensity 4591.802734 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.397225 ;
+    cp:positionY 0.800504 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/green_block/position> a cp:Position ;
+    cp:positionX 3.226637 ;
+    cp:positionY 0.961931 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/28/object/red_block/position> a cp:Position ;
+    cp:positionX 3.452091 ;
+    cp:positionY 0.860012 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/3> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/3/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/3/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/3/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/3/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/red_block> ;
+    cp:index "3"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/3/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/3/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/3/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/3/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5364.668945 ;
+    cp:lightIntensity 5292.649902 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.444967 ;
+    cp:positionY 0.781762 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/green_block/position> a cp:Position ;
+    cp:positionX 3.229667 ;
+    cp:positionY 0.920264 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/3/object/red_block/position> a cp:Position ;
+    cp:positionX 3.457794 ;
+    cp:positionY 0.933385 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/4> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/4/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/4/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/4/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/4/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/red_block> ;
+    cp:index "4"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/4/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/4/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/4/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/4/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5870.288086 ;
+    cp:lightIntensity 4985.399414 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.356905 ;
+    cp:positionY 0.765104 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/green_block/position> a cp:Position ;
+    cp:positionX 3.264559 ;
+    cp:positionY 0.957888 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/4/object/red_block/position> a cp:Position ;
+    cp:positionX 3.521072 ;
+    cp:positionY 0.94909 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/5> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/5/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/5/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/5/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/5/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/red_block> ;
+    cp:index "5"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/5/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/5/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/5/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/5/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5735.405273 ;
+    cp:lightIntensity 5030.997559 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.389468 ;
+    cp:positionY 0.801482 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/green_block/position> a cp:Position ;
+    cp:positionX 3.289467 ;
+    cp:positionY 0.912227 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/5/object/red_block/position> a cp:Position ;
+    cp:positionX 3.540956 ;
+    cp:positionY 0.904148 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/6> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/6/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/6/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/6/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/6/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/red_block> ;
+    cp:index "6"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/6/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/6/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/6/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/6/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5703.003418 ;
+    cp:lightIntensity 5121.704102 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.400712 ;
+    cp:positionY 0.821667 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/green_block/position> a cp:Position ;
+    cp:positionX 3.268353 ;
+    cp:positionY 0.912777 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/6/object/red_block/position> a cp:Position ;
+    cp:positionX 3.461704 ;
+    cp:positionY 0.900018 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/7> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/7/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/7/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/7/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/7/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/red_block> ;
+    cp:index "7"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/7/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/7/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/7/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/7/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5325.104004 ;
+    cp:lightIntensity 5049.402832 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.447491 ;
+    cp:positionY 0.816193 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/green_block/position> a cp:Position ;
+    cp:positionX 3.295715 ;
+    cp:positionY 0.995329 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/7/object/red_block/position> a cp:Position ;
+    cp:positionX 3.549397 ;
+    cp:positionY 0.906143 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/8> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/8/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/8/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/8/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/8/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/red_block> ;
+    cp:index "8"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/8/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/8/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/8/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/8/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5770.680176 ;
+    cp:lightIntensity 4535.058594 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.357534 ;
+    cp:positionY 0.783422 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/green_block/position> a cp:Position ;
+    cp:positionX 3.202316 ;
+    cp:positionY 0.999791 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/8/object/red_block/position> a cp:Position ;
+    cp:positionX 3.505707 ;
+    cp:positionY 0.878238 ;
+    cp:positionZ 0.392775 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/9> a cp:Episode ;
+    cp:frameCount "2425"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/toy-blocks-round1-final/episode/9/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/toy-blocks-round1-final/episode/9/color/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/9/color/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/9/color/red_block> ;
+    cp:hasTaskObject <http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/blue_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/green_block>,
+        <http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/red_block> ;
+    cp:index "9"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the bridge, the cylinder and the triangle and place them into the storage box." .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/9/color/blue_block> a cp:ObjectColor ;
+    cp:colorB 2.0 ;
+    cp:colorG 0.2 ;
+    cp:colorR 0.2 ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/9/color/green_block> a cp:ObjectColor ;
+    cp:colorB 0.0 ;
+    cp:colorG 1.01 ;
+    cp:colorR 0.0 ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/9/color/red_block> a cp:ObjectColor ;
+    cp:colorB 0.2 ;
+    cp:colorG 0.2 ;
+    cp:colorR 2.0 ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/9/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5538.958984 ;
+    cp:lightIntensity 4538.459961 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/blue_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/blue_block/position> ;
+    cp:name "blue_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/blue_block/position> a cp:Position ;
+    cp:positionX 3.42667 ;
+    cp:positionY 0.769542 ;
+    cp:positionZ 0.392777 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/green_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/green_block/position> ;
+    cp:name "green_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/green_block/position> a cp:Position ;
+    cp:positionX 3.29932 ;
+    cp:positionY 0.936955 ;
+    cp:positionZ 0.392774 .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/red_block> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/red_block/position> ;
+    cp:name "red_block" .
+
+<http://taica.course/cp/data/toy-blocks-round1-final/episode/9/object/red_block/position> a cp:Position ;
+    cp:positionX 3.545925 ;
+    cp:positionY 0.883665 ;
+    cp:positionZ 0.392775 .
+
